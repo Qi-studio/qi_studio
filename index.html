@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en" xml:lang="en">
+  <head>
+    <title>Qi Li — Academic Homepage</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="chrome=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Qi Li — research, publications, and academic activities." />
+    <link rel="stylesheet" href="lib/bootstrap-3.3.7-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="lib/font-awesome-4.7.0-2/css/font-awesome.min.css" />
+    <link rel="stylesheet" href="lib/academicons-1.8.6-2/css/academicons.min.css" />
+    <link rel="stylesheet" href="stylesheets/styles.css" />
+    <link rel="stylesheet" href="stylesheets/pub-styles.css" />
+    <link rel="stylesheet" href="stylesheets/qi-publications.css" />
+    <link rel="shortcut icon" href="img/icons/favicon.png" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="row">
+        <!-- Original Victoria Lin template: fixed profile/navigation column. -->
+        <div class="side-bar col-md-4 col-sm-12 col-xs-12">
+          <div class="side-bar-panel">
+            <div class="navbar">
+              <h4>Navigation</h4>
+              <button class="nav-toggle" type="button" aria-controls="site-navigation" aria-expanded="false">
+                <i class="fa fa-bars" aria-hidden="true"></i>
+                <span class="sr-only">Navigation</span>
+              </button>
+              <ul id="site-navigation" style="padding-left:16px;list-style-type:none">
+                <li class="li-relaxed"><img src="img/icons/curriculum.svg" width="16" alt="" />&nbsp;&nbsp;&nbsp;&nbsp;<a href="#about-me">About Me</a></li>
+                <li class="li-relaxed"><img src="img/icons/scroll.png" width="16" alt="" />&nbsp;&nbsp;&nbsp;&nbsp;<a href="#publication">Publications</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="identity-row">
+            <h1><span class="english-name">Qi Li</span></h1>
+            <div class="contact-card">
+              <img class="profile-avatar" src="img/qi-li-profile.webp" alt="Qi Li with family" />
+              <div class="contacts">
+                <div class="title">Applied Scientist</div>
+                <div class="address">
+                  <i class="fa fa-map-marker" aria-hidden="true"></i> Seattle, WA
+                </div>
+                <div class="email">
+                  <i class="fa fa-envelope" aria-hidden="true"></i>
+                  <a href="mailto:liqi.cs@hotmail.com" style="font-family: Lato, sans-serif; font-weight: 400">liqi.cs@hotmail.com</a>
+                </div>
+                <div class="social-networks">
+                  <a href="https://www.linkedin.com/in/qi-li-5575a65b/" target="_blank" rel="noreferrer"><img class="btn-svg" alt="LinkedIn" src="img/icons/linkedin-logo.svg" width="24.5" /></a>
+                  <a href="https://scholar.google.com/citations?user=t8AtPBIAAAAJ&amp;hl=en" target="_blank" rel="noreferrer"><img class="btn-svg" alt="Google Scholar" src="img/icons/googlescholar.svg" width="24.5" /></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Original Victoria Lin template: publication/content column. -->
+        <div class="col-md-8 col-sm-12 col-xs-12 main-body">
+          <div>
+            <div class="section about-me-section">
+              <h3 id="about-me"><a class="anchor" href="#about-me" aria-hidden="true"><span class="octicon octicon-link"></span></a>About Me</h3>
+              <p>
+                I am an Applied Scientist at Amazon, working on
+                generative AI and multimodal computer vision. My recent
+                research focuses on controllable image generation, efficient
+                diffusion models, and intelligent content creation.
+              </p>
+              <p>
+                I earned my Ph.D. in Chemical and Petroleum Engineering from
+                the University of Calgary. My research focused on developing
+                efficient and stable methods for geophysical data modeling by
+                integrating Bayesian statistical learning with mathematical
+                and computational techniques for fluid mechanics. The goal was
+                to accurately represent the underlying physics while enabling
+                reliable geophysical data interpretation and forecasting.
+              </p>
+              <p>
+                I also earned master's degrees in Computer Science and
+                Petroleum Engineering from the University of California, Los
+                Angeles and the University of Southern California,
+                respectively.
+              </p>
+              <p>Please see my <a href="https://scholar.google.com/citations?user=t8AtPBIAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar profile</a> for the complete and authoritative publication list.</p>
+            </div>
+
+            <div class="section">
+              <h3 id="publication"><a class="anchor" href="#publication" aria-hidden="true"><span class="octicon octicon-link"></span></a>Publications</h3>
+              <p class="publication-intro"><img src="img/icons/scroll.png" width="16" alt="" /> Publication data from <a href="https://scholar.google.com/citations?user=t8AtPBIAAAAJ&amp;hl=en" target="_blank" rel="noreferrer">Google Scholar</a>. Official project pages are included when listed in the paper.</p>
+              <p class="contribution-note">* Equal contribution</p>
+
+              <div class="pub-filter" role="group" aria-label="Filter featured publications">
+                <button class="active" data-filter="all">All featured</button>
+                <button data-filter="diffusion-models">Image/Video Diffusion Model</button>
+                <button data-filter="virtual-try-on">Virtual Try-On</button>
+                <button data-filter="multimodal">Multimodal</button>
+                <button data-filter="language-models">Language Models</button>
+                <button data-filter="microseismic">Microseismic</button>
+              </div>
+
+              <nav class="publication-timeline" aria-label="Publication timeline">
+                <span class="timeline-track" aria-hidden="true"><i></i></span>
+                <button type="button" data-target="publications-2026"><span></span><b>2026</b></button>
+                <button type="button" data-target="publications-2025"><span></span><b>2025</b></button>
+                <button type="button" data-target="publications-2024"><span></span><b>2024</b></button>
+                <button type="button" data-target="publications-2020"><span></span><b>2020</b></button>
+                <button type="button" data-target="publications-2019"><span></span><b>2019</b></button>
+                <button type="button" data-target="publications-2018"><span></span><b>2018</b></button>
+                <button type="button" data-target="publications-2017"><span></span><b>2017</b></button>
+                <button type="button" data-target="publications-2016"><span></span><b>2016</b></button>
+                <button type="button" data-target="publications-2015"><span></span><b>2015</b></button>
+              </nav>
+
+              <div class="showcase-publications">
+                <h4 class="publication-year" id="publications-2026" data-timeline-year="publications-2026">2026</h4>
+                <article class="showcase-paper" data-topic="diffusion-models virtual-try-on">
+                  <a class="demo-frame project-preview preview-dit image-preview" href="https://dit-vton.github.io/DiT-VTON/" target="_blank" rel="noreferrer">
+                    <img src="img/dit-vton-intro.webp" alt="DiT-VTON multi-category virtual try-on and image-editing examples" loading="lazy" />
+                    <small>OPEN PROJECT ↗</small>
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>WACV 2026</span> Image/Video Diffusion Model · Virtual Try-On</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2510.04797" target="_blank" rel="noreferrer">DiT-VTON: Diffusion Transformer Framework for Unified Multi-Category Virtual Try-On and Virtual Try-All with Integrated Image Editing</a>
+                    <div class="authors"><span class="author-me">Qi Li*</span>, Shuwen Qiu*, Julien Han, Xingzi Xu, Mehmet Saygin Seyfioglu, Kee Kiat Koo, Karim Bouyarmane</div>
+                    <p>A unified diffusion-transformer framework that expands virtual try-on to diverse product categories and integrated image-editing tasks.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/abs/2510.04797" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><a class="btn btn-default btn-xs btn-pub project-btn" href="https://dit-vton.github.io/DiT-VTON/" target="_blank" rel="noreferrer">Project / Demo</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">DiT-VTON adapts diffusion transformers to image-conditioned virtual try-on, studies multiple conditioning configurations, and scales beyond garments to a broad Virtual Try-All setting with pose preservation, localized editing, texture transfer, and object-level customization.</div>
+                  </div>
+                </article>
+
+                <article class="showcase-paper" data-topic="diffusion-models virtual-try-on">
+                  <a class="demo-frame project-preview preview-smf image-preview" href="https://smf-vto.github.io" target="_blank" rel="noreferrer">
+                    <img src="img/smf-vto-text-instruct.jpg" alt="Style-instructed mask-free virtual try-on examples" loading="lazy" />
+                    <small>OPEN PROJECT ↗</small>
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>CVPR 2026</span> Image/Video Diffusion Model · Virtual Try-On</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2603.29587" target="_blank" rel="noreferrer">Style-Instructed Mask-Free Virtual Try On</a>
+                    <div class="authors">Mengqi Zhang, <span class="author-me">Qi Li</span>, Mehmet Saygin Seyfioglu, Karim Bouyarmane</div>
+                    <p>Mask-free virtual try-on with attention guidance and natural-language control over garment category and wearing style.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/abs/2603.29587" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><a class="btn btn-default btn-xs btn-pub project-btn" href="https://smf-vto.github.io" target="_blank" rel="noreferrer">Project / Demo</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">This work removes the mask requirement from virtual try-on, uses attention-based guidance to focus generation on the target garment region, and adds instruction prompts for flexible, user-directed styling.</div>
+                  </div>
+                </article>
+
+                <h4 class="publication-year" id="publications-2025" data-timeline-year="publications-2025">2025</h4>
+                <article class="showcase-paper model-release" data-topic="diffusion-models virtual-try-on">
+                  <a class="demo-frame image-preview nova-video-preview" href="https://www.youtube.com/watch?v=JGQ8fA8mCKs" target="_blank" rel="noreferrer">
+                    <img src="img/nova-try-on-youtube.jpg" alt="Amazon Nova Canvas Virtual Try-On and Try-All video demonstration" loading="lazy" />
+                    <span class="video-play"><i class="fa fa-play" aria-hidden="true"></i></span>
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>MODEL RELEASE</span> Amazon Nova</div>
+                    <a class="pubtitle" href="https://aws.amazon.com/about-aws/whats-new/2025/07/amazon-nova-canvas-virtual-try-on-style-options-image-generation/" target="_blank" rel="noreferrer">Amazon Nova Canvas Virtual Try-On / Try-All</a>
+                    <p>Released Amazon Nova Canvas capabilities for visualizing garments, accessories, furniture, and related products in context.</p>
+                    <div class="links">
+                      <a class="btn btn-default btn-xs btn-pub project-btn" href="https://aws.amazon.com/about-aws/whats-new/2025/07/amazon-nova-canvas-virtual-try-on-style-options-image-generation/" target="_blank" rel="noreferrer">Official Webpage</a>
+                      <a class="btn btn-default btn-xs btn-pub" href="https://www.youtube.com/watch?v=JGQ8fA8mCKs" target="_blank" rel="noreferrer"><i class="fa fa-youtube-play" aria-hidden="true"></i>&nbsp; Video Demo</a>
+                    </div>
+                  </div>
+                </article>
+
+                <article class="showcase-paper" data-topic="diffusion-models virtual-try-on">
+                  <a class="demo-frame project-preview preview-instruct image-preview crop-top" href="https://instructvton.github.io/instruct-vton.github.io/" target="_blank" rel="noreferrer">
+                    <img src="img/instructvton-mask-examples.gif" alt="Animated InstructVTON auto-masking examples" loading="lazy" />
+                    <small>OPEN PROJECT ↗</small>
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>CVPR 2025</span> Image/Video Diffusion Model · Virtual Try-On</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2509.20524" target="_blank" rel="noreferrer">InstructVTON: Optimal Auto-Masking and Natural-Language-Guided Interactive Style Control for Inpainting-Based Virtual Try-On</a>
+                    <div class="authors">Julien Han, Shuwen Qiu, <span class="author-me">Qi Li</span>, Xingzi Xu, Mehmet Saygin Seyfioglu, Kavosh Asadi, Karim Bouyarmane</div>
+                    <p>An instruction-following VTON system for automated masking and fine-grained, multi-garment styling control.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/abs/2509.20524" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><a class="btn btn-default btn-xs btn-pub project-btn" href="https://instructvton.github.io/instruct-vton.github.io/" target="_blank" rel="noreferrer">Project / Demo</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">InstructVTON combines vision-language and segmentation models to generate masks automatically from user images and free-text style instructions, including cases that require multiple rounds of generation.</div>
+                  </div>
+                </article>
+
+                <article class="showcase-paper" data-topic="diffusion-models virtual-try-on">
+                  <a class="demo-frame project-preview preview-pose image-preview" href="https://pose-vton.github.io/vto-pose-conditioning/" target="_blank" rel="noreferrer">
+                    <img src="img/pose-vton-pose-control.gif" alt="Animated pose-control virtual try-on examples" loading="lazy" />
+                    <small>OPEN PROJECT ↗</small>
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>CVPR 2025</span> Image/Video Diffusion Model · Virtual Try-On</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2509.20343" target="_blank" rel="noreferrer">Efficient Encoder-Free Pose Conditioning and Pose Control for Virtual Try-On</a>
+                    <div class="authors"><span class="author-me">Qi Li*</span>, Shuwen Qiu*, Julien Han, Xingzi Xu, Mehmet Saygin Seyfioglu, Kee Kiat Koo, Karim Bouyarmane</div>
+                    <p>Parameter-free pose conditioning through spatial concatenation, paired with mixed-mask training for flexible product integration.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/abs/2509.20343" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><a class="btn btn-default btn-xs btn-pub project-btn" href="https://pose-vton.github.io/vto-pose-conditioning/" target="_blank" rel="noreferrer">Project / Demo</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">The paper studies pose maps and skeletons in an encoder-free concatenation baseline. Pose stitching with pose maps gives the strongest realism and preservation, while mixed-mask training supports varied poses and conditions.</div>
+                  </div>
+                </article>
+
+                <article class="showcase-paper" data-topic="diffusion-models virtual-try-on">
+                  <a class="demo-frame project-preview preview-deft image-preview" href="https://deft-vton.github.io/" target="_blank" rel="noreferrer">
+                    <img src="img/deft-vton-showcase.gif" alt="Animated DEFT-VTON results for humans, furniture, graphics, and garment extraction" loading="lazy" />
+                    <small>OPEN PROJECT ↗</small>
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>CVPR 2025</span> Image/Video Diffusion Model · Virtual Try-On</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2509.13506" target="_blank" rel="noreferrer">DEFT-VTON: Efficient Virtual Try-On with Consistent Generalised H-Transform</a>
+                    <div class="authors">Xingzi Xu*, <span class="author-me">Qi Li*</span>, Shuwen Qiu, Julien Han, Karim Bouyarmane</div>
+                    <p>Efficient adaptation of a large diffusion model by training a small h-transform network and using adaptive consistency learning.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/abs/2509.13506" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><a class="btn btn-default btn-xs btn-pub project-btn" href="https://deft-vton.github.io/" target="_blank" rel="noreferrer">Project / Demo</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">DEFT-VTON trains an h-transform network containing roughly 1.42% of the frozen model parameters and combines score matching with adaptive consistency training, reaching competitive results with as few as 15 denoising steps.</div>
+                  </div>
+                </article>
+
+                <h4 class="publication-year" id="publications-2024" data-timeline-year="publications-2024">2024</h4>
+                <article class="showcase-paper" data-topic="language-models">
+                  <a class="demo-frame project-preview preview-solm video-preview" href="https://so-lm.github.io/" target="_blank" rel="noreferrer">
+                    <video autoplay muted loop playsinline preload="metadata" aria-label="SoLM companion-paper demonstration">
+                      <source src="img/solm-companion-demo.mp4" type="video/mp4" />
+                    </video>
+                    <small>OPEN PROJECT ↗</small>
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>EMNLP 2024</span> Language Models</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2411.19301" target="_blank" rel="noreferrer">Structured Object Language Modeling (SoLM): Native Structured Objects Generation Conforming to Complex Schemas with Self-Supervised Denoising</a>
+                    <div class="authors">Amir Tavanaei, Kee Kiat Koo, Hayreddin Ceker, Shaobai Jiang, <span class="author-me">Qi Li</span>, Julien Han, Karim Bouyarmane</div>
+                    <p>Native generation of schema-conforming structured objects through self-supervised denoising rather than prompt engineering.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/abs/2411.19301" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><a class="btn btn-default btn-xs btn-pub project-btn" href="https://so-lm.github.io/" target="_blank" rel="noreferrer">Project / Demo</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">SoLM frames complex structured-object generation as language modeling and uses self-supervised denoising to learn consistency across mixed structured and natural-language facets. Small-scale supervised tuning further improves performance.</div>
+                  </div>
+                </article>
+
+                <article class="showcase-paper" data-topic="multimodal">
+                  <div class="demo-frame image-preview paper-figure">
+                    <img src="img/mivpg-figure-2.webp" alt="Figure 2: overview of the Multi-instance Visual Prompt Generator" loading="lazy" />
+                  </div>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>arXiv 2024</span> Multimodal</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2406.02987" target="_blank" rel="noreferrer">Enhancing Multimodal Large Language Models with Multi-instance Visual Prompt Generator for Visual Representation Enrichment</a>
+                    <div class="authors">Wenliang Zhong, Wenyi Wu, <span class="author-me">Qi Li</span>, Rob Barton, Boxin Du, Shioulin Sam, Karim Bouyarmane, Ismail Tutar, Junzhou Huang</div>
+                    <p>A multi-instance visual prompt generator that enriches visual representations by modeling correlations among images or patches.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/abs/2406.02987" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">MIVPG interprets query-based visual adapters through multi-instance learning and incorporates correlations between related image instances to improve visual-language performance across three public datasets.</div>
+                  </div>
+                </article>
+
+                <article class="showcase-paper" data-topic="multimodal">
+                  <div class="demo-frame image-preview paper-figure tall-figure">
+                    <img src="img/mivc-figure-1.webp" alt="Figure 1: MIVC adaptation with off-the-shelf visual-language models" loading="lazy" />
+                  </div>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>WACV 2024</span> Multimodal</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2312.17109" target="_blank" rel="noreferrer">MIVC: Multiple Instance Visual Component for Visual-Language Models</a>
+                    <div class="authors">Wenyi Wu, <span class="author-me">Qi Li</span>, Wenliang Zhong, Junzhou Huang</div>
+                    <p>A plug-in visual component that aggregates a varying number of image representations in a permutation-invariant way.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/abs/2312.17109" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">MIVC bridges multi-image inputs and off-the-shelf vision-language models, improving visual question answering, classification, and captioning while exposing each image’s contribution to downstream predictions.</div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="complete-list">
+                <h3>Earlier Publications</h3>
+                <p class="complete-list-note">The remaining records from Google Scholar, listed chronologically.</p>
+                <h4 class="publication-year earlier-year" id="publications-2020" data-timeline-year="publications-2020">2020</h4>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-195359-pa.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/biot-coefficient-figures-5-8-9.gif" alt="Animated Figures 5, 8, and 9 showing pore-throat flow units and Biot-coefficient correlations" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>Journal · SPE Drilling &amp; Completion</span> Microseismic</div><a class="pubtitle" href="pubs/spe-195359-pa.pdf" target="_blank">A Correlation for Estimating the Biot Coefficient</a><div class="authors"><span class="author-me">Qi Li</span>, Roberto Aguilera, Héctor Cinco-Ley</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-195359-pa.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <h4 class="publication-year earlier-year" id="publications-2019" data-timeline-year="publications-2019">2019</h4>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-189812-pa.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/srv-asymmetric-figure-4.webp" alt="Figure 4: asymmetric microseismic cloud matched by pore-pressure and ellipsoid contours" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>Journal · SPE Production &amp; Operations</span> Microseismic</div><a class="pubtitle" href="pubs/spe-189812-pa.pdf" target="_blank">A New Simple Analytic Equation for Estimating Asymmetric Growth of Stimulated Reservoir Volume in Anisotropic Shales</a><div class="authors"><span class="author-me">Qi Li</span>, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-189812-pa.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <h4 class="publication-year earlier-year" id="publications-2018" data-timeline-year="publications-2018">2018</h4>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-179153-pa.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/microseismic-spatial-analysis-figures-1-7-8a-8b-16.gif" alt="Animated Figures 1, 7, 8a, 8b, and 16 showing microseismic spatial, magnitude, energy, and diffusivity analyses" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>Journal · SPE Production &amp; Operations</span> Microseismic</div><a class="pubtitle" href="pubs/spe-179153-pa.pdf" target="_blank">An Interpretation of Microseismic Spatial Anomalies, b-values, and Magnitude Analyses to Identify Activated Fracture Networks in Horn River Basin</a><div class="authors">Ahmad Yousefzadeh, <span class="author-me">Qi Li</span>, Carlos Virués, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-179153-pa.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-190087-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/geostatistical-simulation-figure-5.webp" alt="Figure 5: TopoSim with SOM and FILTERSIM geostatistical simulation results" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE Western Regional Meeting</span> Microseismic</div><a class="pubtitle" href="pubs/spe-190087-ms.pdf" target="_blank">Unsupervised Statistical Learning with Integrated Pattern-Based Geostatistical Simulation</a><div class="authors"><span class="author-me">Qi Li</span>, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-190087-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-190018-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/fluid-diffusivity-figure-6.webp" alt="Figure 6: relative probability of observing microseismic events by injection time and distance" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE Western Regional Meeting</span> Microseismic</div><a class="pubtitle" href="pubs/spe-190018-ms.pdf" target="_blank">Parametric Probabilistic Models for Fluid Diffusivity Inversion and Forward Microseismic Generation Using Seismicity Rates</a><div class="authors"><span class="author-me">Qi Li</span>, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-190018-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <div class="compact-paper text-only"><div class="showcase-copy"><div class="paper-kicker"><span>Dissertation</span> Microseismic</div><a class="pubtitle" href="pubs/ucalgary-2018-li-qi-dissertation.pdf" target="_blank">Microseismic Based Reservoir Characterization (SBRC): Stimulated Reservoir Volume, Diffusivity, Geomechanics and Probabilistic Modeling</a><div class="authors"><span class="author-me">Qi Li</span></div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/ucalgary-2018-li-qi-dissertation.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <h4 class="publication-year earlier-year" id="publications-2017" data-timeline-year="publications-2017">2017</h4>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-185057-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/horn-river-model-comparison-figure-1.webp" alt="Figure 1: schematic stratigraphy of the Horn River Basin" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE Unconventional Resources Conference</span> Microseismic</div><a class="pubtitle" href="pubs/spe-185057-ms.pdf" target="_blank">Comparison of PKN, KGD, Pseudo3D, and Diffusivity Models for Hydraulic Fracturing of the Horn River Basin Shale Gas Formations Using Microseismic Data</a><div class="authors">Ahmad Yousefzadeh, <span class="author-me">Qi Li</span>, Carlos Virués, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-185057-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <h4 class="publication-year earlier-year" id="publications-2016" data-timeline-year="publications-2016">2016</h4>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/urtec-2460254-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/urtec-wellpads-figure-16.webp" alt="Figure 16: microseismic-event distributions from fracturing stages 13 to 17 in well E2" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span><a href="https://www.linkedin.com/company/unconventional-resources-technology-conference-urtec" target="_blank" rel="noreferrer">Unconventional Resources Technology Conference (URTeC)</a></span> Microseismic</div><a class="pubtitle" href="pubs/urtec-2460254-ms.pdf" target="_blank">Integrated Interpretation of Microseismic and Petroleum Engineering Data for Comparison of Gas Production in Two Interfering Adjacent Wellpads in the Horn River Basin, Canada</a><div class="authors">Ahmad Yousefzadeh, <span class="author-me">Qi Li</span>, Carlos Virués, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/urtec-2460254-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-179153-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/fracture-networks-figure-3-panels.gif" alt="Animated Figure 3 panels a through f showing microseismic spatial patterns across six fracturing stages" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE Hydraulic Fracturing Technology Conference</span> Microseismic</div><a class="pubtitle" href="pubs/spe-179153-ms.pdf" target="_blank">Identification of Activated Fracture Networks Using Microseismic Spatial Anomalies, b-values, and Magnitude Analyses in Horn River Basin</a><div class="authors">Ahmad Yousefzadeh, <span class="author-me">Qi Li</span>, Carlos Virués, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-179153-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <h4 class="publication-year earlier-year" id="publications-2015" data-timeline-year="publications-2015">2015</h4>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-177277-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/microseismic-101-figures-8-10.gif" alt="Animated Figures 8 and 10: fracturing modes and microseismic patterns" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE LACPEC</span> Microseismic</div><a class="pubtitle" href="pubs/spe-177277-ms.pdf" target="_blank">Microseismic 101: Monitoring and Evaluating Hydraulic Fracturing to Improve the Efficiency of Oil and Gas Recovery from Unconventional Reservoirs</a><div class="authors">Ahmad Yousefzadeh, <span class="author-me">Qi Li</span>, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-177277-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-175896-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/wellbore-stability-figure-3.webp" alt="Figure 3: Mohr's circle for rock containing multiple planes of weakness" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE/CSUR Unconventional Resources Conference</span> Microseismic</div><a class="pubtitle" href="pubs/spe-175896-ms.pdf" target="_blank">Anisotropic Wellbore Stability Model for Naturally Fractured and Foliated Formations with Multi-Weakness Plane Failure</a><div class="authors"><span class="author-me">Qi Li</span>, Ahmad Yousefzadeh, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-175896-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+                <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-177265-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/sbrc-mogi-figure-7.webp" alt="Figure 7: Mogi empirical rock-failure relationships under different principal stresses" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE LACPEC</span> Microseismic</div><a class="pubtitle" href="pubs/spe-177265-ms.pdf" target="_blank">New Seismic Base Reservoir Characterization (SBRC) Geomechanical Model Based on Mogi Empirical Rock Failure Relationship</a><div class="authors"><span class="author-me">Qi Li</span>, Ahmad Yousefzadeh, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-177265-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
+              </div>
+            </div>
+
+            <div class="section">
+              <h3 id="mentorship"><a class="anchor" href="#mentorship" aria-hidden="true"><span class="octicon octicon-link"></span></a>Mentorship</h3>
+              <p style="font-weight: 400; font-size: 14.5px"><i>I am very fortunate to have hosted the following talented interns.</i></p>
+              <div class="mentorship-list">
+                <div class="mentorship-item">
+                  <img class="mentor-marker" src="img/icons/diamond.svg" alt="" />
+                  <span class="mentor-name">Shuwen Qiu</span>
+                  <span class="mentor-meta"><i class="fa fa-graduation-cap" aria-hidden="true"></i><span>University of California, Los Angeles</span></span>
+                  <span class="mentor-meta"><i class="fa fa-home" aria-hidden="true"></i><span>Amazon, 2024</span></span>
+                </div>
+                <div class="mentorship-item">
+                  <img class="mentor-marker" src="img/icons/diamond.svg" alt="" />
+                  <span class="mentor-name">Xingzi Xu</span>
+                  <span class="mentor-meta"><i class="fa fa-graduation-cap" aria-hidden="true"></i><span>Duke University</span></span>
+                  <span class="mentor-meta"><i class="fa fa-home" aria-hidden="true"></i><span>Amazon, 2024</span></span>
+                </div>
+                <div class="mentorship-item">
+                  <img class="mentor-marker" src="img/icons/diamond.svg" alt="" />
+                  <span class="mentor-name">Mengqi Zhang</span>
+                  <span class="mentor-meta"><i class="fa fa-graduation-cap" aria-hidden="true"></i><span>Georgia Tech</span></span>
+                  <span class="mentor-meta"><i class="fa fa-home" aria-hidden="true"></i><span>Amazon, 2025</span></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="section">
+              <h3 id="service"><a class="anchor" href="#service" aria-hidden="true"><span class="octicon octicon-link"></span></a>Academic Service</h3>
+              <p><strong>Reviewer:</strong> CVPR, ICML, COLM, SIGGRAPH</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-bottom-updated-footer"><footer><p><small>&copy; 2026 Qi Li. Template adapted from <a href="https://github.com/todpole3/todpole3.github.io" target="_blank" rel="noreferrer">Victoria Lin</a>.</small></p></footer></div>
+    </div>
+
+    <script src="javascripts/jquery-3.3.1.min.js"></script>
+    <script src="lib/bootstrap-3.3.7-dist/js/bootstrap.min.js"></script>
+    <script src="javascripts/scale.fix.js"></script>
+    <script src="javascripts/inline-svg.js"></script>
+    <script>
+      document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener("click", function (event) {
+          var target = document.querySelector(link.getAttribute("href"));
+          if (!target) return;
+          event.preventDefault();
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+      var navToggle = document.querySelector(".nav-toggle");
+      var navBar = document.querySelector(".navbar");
+      if (navToggle && navBar) navToggle.addEventListener("click", function () {
+        var open = navBar.classList.toggle("is-open");
+        navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+        document.body.classList.toggle("nav-open", open);
+      });
+      document.querySelectorAll(".abstract-toggle").forEach(function (button) {
+        button.addEventListener("click", function () {
+          var panel = button.closest(".showcase-copy").querySelector(".abstract");
+          panel.classList.toggle("open");
+          button.textContent = panel.classList.contains("open") ? "Hide abstract" : "Abstract";
+        });
+      });
+      document.querySelectorAll(".bibtex-toggle").forEach(function (button) {
+        button.addEventListener("click", function () {
+          var panel = button.closest(".showcase-copy").querySelector(".bibtex");
+          panel.classList.toggle("open");
+          button.textContent = panel.classList.contains("open") ? "Hide BibTeX" : "BibTeX";
+        });
+      });
+      document.querySelectorAll(".pub-filter button").forEach(function (button) {
+        button.addEventListener("click", function () {
+          var filter = button.dataset.filter;
+          document.querySelectorAll(".pub-filter button").forEach(function (item) { item.classList.remove("active"); });
+          button.classList.add("active");
+          document.querySelectorAll(".showcase-paper, .compact-paper").forEach(function (paper) {
+            var topics = paper.classList.contains("compact-paper")
+              ? ["microseismic"]
+              : paper.dataset.topic.split(" ");
+            paper.hidden = filter !== "all" && !topics.includes(filter);
+          });
+          document.querySelectorAll(".publication-year").forEach(function (heading) {
+            var hasVisiblePaper = false;
+            var sibling = heading.nextElementSibling;
+            while (sibling && !sibling.classList.contains("publication-year")) {
+              if ((sibling.classList.contains("showcase-paper") || sibling.classList.contains("compact-paper")) && !sibling.hidden) {
+                hasVisiblePaper = true;
+                break;
+              }
+              sibling = sibling.nextElementSibling;
+            }
+            heading.hidden = !hasVisiblePaper;
+            var timelineButton = document.querySelector('.publication-timeline button[data-target="' + heading.id + '"]');
+            if (timelineButton) timelineButton.hidden = heading.hidden;
+          });
+          var completeList = document.querySelector(".complete-list");
+          if (completeList) {
+            completeList.classList.toggle("filtered-empty", !completeList.querySelector(".compact-paper:not([hidden])"));
+          }
+        });
+      });
+
+      var publicationSection = document.querySelector("#publication");
+      var publicationTimeline = document.querySelector(".publication-timeline");
+      var timelineSections = Array.from(document.querySelectorAll("[data-timeline-year]"));
+      var timelineButtons = Array.from(document.querySelectorAll(".publication-timeline button"));
+      var timelineProgress = document.querySelector(".timeline-track i");
+
+      function setActiveTimeline(targetId) {
+        var activeIndex = timelineButtons.findIndex(function (button) {
+          return button.dataset.target === targetId;
+        });
+        timelineButtons.forEach(function (button, index) {
+          button.classList.toggle("active", index === activeIndex);
+        });
+        if (activeIndex >= 0 && timelineProgress) {
+          timelineProgress.style.height = (activeIndex / (timelineButtons.length - 1) * 100) + "%";
+        }
+      }
+
+      timelineButtons.forEach(function (button) {
+        button.addEventListener("click", function () {
+          var target = document.getElementById(button.dataset.target);
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+      });
+
+      function updatePublicationTimeline() {
+        if (!publicationTimeline || !publicationSection) return;
+        var section = publicationSection.closest(".section");
+        var bounds = section.getBoundingClientRect();
+        publicationTimeline.classList.toggle("visible", bounds.top <= 80 && bounds.bottom > 80);
+
+        var marker = window.innerHeight * .36;
+        var current = timelineSections[0];
+        timelineSections.forEach(function (item) {
+          if (!item.hidden && item.getBoundingClientRect().top <= marker) current = item;
+        });
+        if (current) setActiveTimeline(current.dataset.timelineYear);
+      }
+
+      window.addEventListener("scroll", updatePublicationTimeline, { passive: true });
+      window.addEventListener("resize", updatePublicationTimeline);
+      updatePublicationTimeline();
+    </script>
+  </body>
+</html>
