@@ -3,6 +3,16 @@
   font-style: italic;
 }
 .contribution-note { margin-top: -12px; color: #888; font-size: 12px; font-style: italic; }
+.release-role {
+  display: table;
+  margin: 7px 0 3px;
+  padding: 3px 8px;
+  border-left: 3px solid #e3b341;
+  background: #fff4bf;
+  color: #444;
+  font-size: 13px;
+  font-weight: 600;
+}
 
 .pub-filter {
   display: flex;
