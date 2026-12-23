@@ -100,6 +100,7 @@
 
               <nav class="publication-timeline" aria-label="Publication timeline">
                 <span class="timeline-track" aria-hidden="true"><i></i></span>
+                <button type="button" data-target="publications-2027"><span></span><b>2027</b></button>
                 <button type="button" data-target="publications-2026"><span></span><b>2026</b></button>
                 <button type="button" data-target="publications-2025"><span></span><b>2025</b></button>
                 <button type="button" data-target="publications-2024"><span></span><b>2024</b></button>
@@ -112,7 +113,36 @@
               </nav>
 
               <div class="showcase-publications">
+                <h4 class="publication-year" id="publications-2027" data-timeline-year="publications-2027">2027</h4>
+                <article class="showcase-paper">
+                  <a class="demo-frame image-preview paper-figure" href="https://openreview.net/pdf?id=Wgqx6XoFe1" target="_blank" rel="noreferrer" aria-label="Open ICLR 2027 paper PDF">
+                    <img src="img/recat-overview.png" alt="ReCAT training and test-time application overview" loading="lazy" />
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>ICLR 2027 · ACCEPTED</span></div>
+                    <a class="pubtitle" href="https://openreview.net/pdf?id=Wgqx6XoFe1" target="_blank" rel="noreferrer">ReCAT: Recurrent Composable Activation Transition for Test-Time Scaling of Diffusion Models</a>
+                    <div class="authors"><a href="https://openreview.net/profile?id=~Weiyi_Wu1" target="_blank" rel="noreferrer">Weiyi Wu</a>, <a href="https://openreview.net/profile?id=~Yafei_Mao1" target="_blank" rel="noreferrer">Yafei Mao</a>, <span class="author-me"><a href="https://openreview.net/profile?id=~Qi_Li30" target="_blank" rel="noreferrer">Qi Li</a></span>, <a href="https://openreview.net/profile?id=~Vivek_Yadav1" target="_blank" rel="noreferrer">Vivek Yadav</a>, <a href="https://openreview.net/profile?id=~Farah_Kassim1" target="_blank" rel="noreferrer">Farah Kassim</a>, <a href="https://openreview.net/profile?id=~Mikel_Zuniga1" target="_blank" rel="noreferrer">Mikel Zuniga</a></div>
+                    <p>Sequential test-time scaling that recurrently refines a single internal diffusion-model state without online reward queries or multiple generation trajectories.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://openreview.net/pdf?id=Wgqx6XoFe1" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">Diffusion test-time scaling typically spends additional compute on generating, evaluating, or revising multiple candidates. We introduce ReCAT, a sequential scaling method that instead refines a single evolving internal state within one sampling trajectory. At a fixed intervention point, the frozen generator computes an intermediate activation once; a lightweight prompt- and state-conditioned controller then recurrently applies the same learned transition for a number of steps chosen at inference before generation resumes. Each additional refinement step requires only one controller call and no online reward queries. Reward-Ascent Matching (RAM) learns this transition from black-box rewards by fitting reward changes to activation displacements within sample groups and distilling the resulting secant directions across prompts. The resulting controller can be used directly; an optional second stage, Reward-Flow Calibration (RFC), further calibrates it on states reached by the controller's own updates using antithetic continuation probes. Neither stage backpropagates through the generator or reward model. Across three diffusion backbones and four target rewards, RAM alone yields consistent reward improvements, RFC provides additional gains, and reward gains increase with the number of refinement steps throughout the calibrated range. ReCAT also composes with search-based test-time scaling methods, improving Best-of-N search and gradient-based noise search. Code and checkpoints will be publicly available.</div>
+                  </div>
+                </article>
+
                 <h4 class="publication-year" id="publications-2026" data-timeline-year="publications-2026">2026</h4>
+                <article class="showcase-paper" data-topic="language-models">
+                  <a class="demo-frame image-preview paper-figure" href="https://arxiv.org/abs/2612.31084" target="_blank" rel="noreferrer" aria-label="Open One Model, Two Speeds on arXiv">
+                    <img src="img/one-model-two-speeds-overview.png" alt="One Model, Two Speeds reasoning marginals and distilled decision modes overview" loading="lazy" />
+                  </a>
+                  <div class="showcase-copy">
+                    <div class="paper-kicker"><span>ARXIV 2026</span> Language Models · Reasoning · Calibration</div>
+                    <a class="pubtitle" href="https://arxiv.org/abs/2612.31084" target="_blank" rel="noreferrer">One Model, Two Speeds: Self-Distilling Reasoning Marginals into Calibrated Decision Modes</a>
+                    <div class="authors">Wenliang Zhong, <span class="author-me">Qi Li</span>, Kushal Kumar, Prashant Mathur, Abhishek Dan, Rob Barton</div>
+                    <p>A self-distilled two-speed language model that combines deep reasoning with fast, calibrated decision-making.</p>
+                    <div class="links"><a class="btn btn-default btn-xs btn-pub" href="https://arxiv.org/pdf/2612.31084" target="_blank" rel="noreferrer"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a><button class="btn btn-default btn-xs btn-pub abstract-toggle" type="button">Abstract</button></div>
+                    <div class="abstract">A single language model learns both a reasoning mode and a fast decision mode by self-distilling the soft answer distribution of its own reasoning rollouts. The resulting two-speed design improves accuracy and calibration without requiring reasoning overhead for every query.</div>
+                  </div>
+                </article>
+
                 <article class="showcase-paper" data-topic="diffusion-models virtual-try-on">
                   <a class="demo-frame project-preview preview-dit image-preview" href="https://dit-vton.github.io/DiT-VTON/" target="_blank" rel="noreferrer">
                     <img src="img/dit-vton-intro.webp" alt="DiT-VTON multi-category virtual try-on and image-editing examples" loading="lazy" />
@@ -286,31 +316,6 @@
                 <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-177277-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/microseismic-101-figures-8-10.gif" alt="Animated Figures 8 and 10: fracturing modes and microseismic patterns" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE LACPEC</span> Microseismic</div><a class="pubtitle" href="pubs/spe-177277-ms.pdf" target="_blank">Microseismic 101: Monitoring and Evaluating Hydraulic Fracturing to Improve the Efficiency of Oil and Gas Recovery from Unconventional Reservoirs</a><div class="authors">Ahmad Yousefzadeh, <span class="author-me">Qi Li</span>, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-177277-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
                 <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-175896-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/wellbore-stability-figure-3.webp" alt="Figure 3: Mohr's circle for rock containing multiple planes of weakness" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE/CSUR Unconventional Resources Conference</span> Microseismic</div><a class="pubtitle" href="pubs/spe-175896-ms.pdf" target="_blank">Anisotropic Wellbore Stability Model for Naturally Fractured and Foliated Formations with Multi-Weakness Plane Failure</a><div class="authors"><span class="author-me">Qi Li</span>, Ahmad Yousefzadeh, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-175896-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
                 <div class="compact-paper has-figure"><a class="compact-figure" href="pubs/spe-177265-ms.pdf" target="_blank" aria-label="Open paper PDF"><img src="img/sbrc-mogi-figure-7.webp" alt="Figure 7: Mogi empirical rock-failure relationships under different principal stresses" loading="lazy" /></a><div class="showcase-copy"><div class="paper-kicker"><span>SPE LACPEC</span> Microseismic</div><a class="pubtitle" href="pubs/spe-177265-ms.pdf" target="_blank">New Seismic Base Reservoir Characterization (SBRC) Geomechanical Model Based on Mogi Empirical Rock Failure Relationship</a><div class="authors"><span class="author-me">Qi Li</span>, Ahmad Yousefzadeh, Roberto Aguilera</div><div class="links"><a class="btn btn-default btn-xs btn-pub" href="pubs/spe-177265-ms.pdf" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> PDF</a></div></div></div>
-              </div>
-            </div>
-
-            <div class="section">
-              <h3 id="mentorship"><a class="anchor" href="#mentorship" aria-hidden="true"><span class="octicon octicon-link"></span></a>Mentorship</h3>
-              <p style="font-weight: 400; font-size: 14.5px"><i>I am very fortunate to have hosted the following talented interns.</i></p>
-              <div class="mentorship-list">
-                <div class="mentorship-item">
-                  <img class="mentor-marker" src="img/icons/diamond.svg" alt="" />
-                  <span class="mentor-name">Shuwen Qiu</span>
-                  <span class="mentor-meta"><i class="fa fa-graduation-cap" aria-hidden="true"></i><span>University of California, Los Angeles</span></span>
-                  <span class="mentor-meta"><i class="fa fa-home" aria-hidden="true"></i><span>Amazon, 2024</span></span>
-                </div>
-                <div class="mentorship-item">
-                  <img class="mentor-marker" src="img/icons/diamond.svg" alt="" />
-                  <span class="mentor-name">Xingzi Xu</span>
-                  <span class="mentor-meta"><i class="fa fa-graduation-cap" aria-hidden="true"></i><span>Duke University</span></span>
-                  <span class="mentor-meta"><i class="fa fa-home" aria-hidden="true"></i><span>Amazon, 2024</span></span>
-                </div>
-                <div class="mentorship-item">
-                  <img class="mentor-marker" src="img/icons/diamond.svg" alt="" />
-                  <span class="mentor-name">Mengqi Zhang</span>
-                  <span class="mentor-meta"><i class="fa fa-graduation-cap" aria-hidden="true"></i><span>Georgia Tech</span></span>
-                  <span class="mentor-meta"><i class="fa fa-home" aria-hidden="true"></i><span>Amazon, 2025</span></span>
-                </div>
               </div>
             </div>
 
